@@ -1,0 +1,6 @@
+{
+  "name": "Almost Win Trap",
+  "description": "A psychological arcade game that manipulates player confidence through a deceptive difficulty curve.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["game-development", "reactive-ui"]
+}
